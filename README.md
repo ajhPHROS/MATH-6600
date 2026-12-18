@@ -73,7 +73,7 @@ A list of possible candidates for project topics will be assembled below as the 
 - [Homework 3](hw/hw03.pdf) is due by ~~6pm on Wednesday, October 7~~ 6pm on Monday, October 12. See solutions [here](https://piazza.com/class/mtbqhy9rr432i1/post/29)
 - [Homework 4](hw/hw04.pdf) is due by 6pm on Monday, October 26. See solutions [here](https://piazza.com/class/mtbqhy9rr432i1/post/34)
 - [Homework 5](hw/hw05.pdf) (Project Proposal) is due by 6pm on Wednesday, November 11.
-- [Homework 6](hw/hw06.pdf) is due by 6pm on Friday, November 20.
+- [Homework 6](hw/hw06.pdf) is due by 6pm on Friday, November 20. See solutions [here](https://piazza.com/class/mtbqhy9rr432i1/post/60)
   
 ## Lecture summaries
 
@@ -204,3 +204,46 @@ A list of possible candidates for project topics will be assembled below as the 
 - Bases for the four fundamental subspaces 
 
 [Notes](notes/lecture16.pdf)
+
+### Lecture 17
+
+- Revisiting well-posedness and four fundamental subspaces
+- The inverse of a differential operator
+- Example: the inverse of the harmonic oscillator
+
+[Notes](notes/lecture17.pdf)
+
+### Lecture 18
+
+- Green's functions and integral kernels
+- Two approaches to construct a Green's function
+- Introducing the Dirac delta distribution
+
+[Notes](notes/lecture18.pdf)
+
+### Lecture 19
+
+- Constructing Green's functions with the Dirac delta
+- Example: Green's function of the 1D Poisson equation
+- Green's functions and integral reformulation
+
+[Notes](notes/lecture19.pdf)
+
+### Lecture 20
+
+- Intro to Hilbert-Schmidt operators
+- Three properties of H-S operators
+- The singular value decomposition (SVD)
+
+[Notes](notes/lecture20.pdf)
+
+### Lecture 21
+
+- The SVD of a H-S operator
+- The SVD and the four fundamental subspaces
+- Low-rank approximation of H-S operators
+
+[Notes](notes/lecture21.pdf)
+
+
+
